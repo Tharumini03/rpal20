@@ -1,0 +1,2 @@
+let add(x) = fn y . x+y in
+Print ((add 4) 5)

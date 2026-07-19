@@ -1,0 +1,2 @@
+let rec power(b,e) = e eq 0 -> 1 | b * power(b, e-1) in
+Print (power(power(2,3), 2))

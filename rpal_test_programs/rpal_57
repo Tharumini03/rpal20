@@ -1,0 +1,5 @@
+let rec apply_n(f, n, x) =
+  n eq 0 -> x | apply_n(f, n-1, f x)
+in
+let double(x) = x*2 in
+Print (apply_n(double, 5, 1))

@@ -1,0 +1,4 @@
+let rec range(lo, hi) =
+  lo gr hi -> nil
+            | (range(lo+1, hi) aug lo)
+in Print (range(1,5))

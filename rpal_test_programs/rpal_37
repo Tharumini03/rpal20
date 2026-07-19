@@ -1,0 +1,2 @@
+let pair(a,b) = (a,b) in
+Print (pair(3,4))

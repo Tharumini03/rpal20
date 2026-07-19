@@ -1,0 +1,2 @@
+let rec len(s) = s eq '' -> 0 | 1 + len(Stern s)
+in Print (len 'hello')

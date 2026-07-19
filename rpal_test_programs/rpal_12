@@ -1,0 +1,5 @@
+let rec fib(n) =
+  n eq 0 -> 0 |
+  n eq 1 -> 1 |
+  fib(n-1)+fib(n-2)
+in Print (fib 7)

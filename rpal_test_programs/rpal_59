@@ -1,0 +1,3 @@
+let rec even(n) = n eq 0 -> true | odd(n-1)
+where rec odd(n) = n eq 0 -> false | even(n-1)
+in Print (even 10)

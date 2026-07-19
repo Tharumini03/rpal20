@@ -1,0 +1,8 @@
+let check(x) =
+  Isinteger x    -> 'int'
+  | Isstring x   -> 'str'
+  | Istruthvalue x -> 'bool'
+  | Istuple x    -> 'tuple'
+  | 'other'
+in
+Print (check 42)
